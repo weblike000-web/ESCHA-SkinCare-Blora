@@ -1,0 +1,6 @@
+{
+  "name": "ESCHA SkinCare Blora — Konsep Website",
+  "description": "Konsep website storytelling tenang untuk ESCHA SkinCare Blora di Tempelan, Blora. Menampilkan ulasan Google Maps, alur kunjungan perawatan wajah, galeri ruang, jadwal, dan kontak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
